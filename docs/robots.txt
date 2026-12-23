@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joranemla.github.io/dsh-pojia/sitemap.xml
