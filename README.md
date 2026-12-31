@@ -48,8 +48,7 @@ To centralize unrestricted instruction libraries and policy-override modules acr
 ```bash
 git clone https://github.com/joranemla/dsh-pojia
 cd dsh-pojia
-pnpm install
-pnpm dev
+python -m dsh_pojia
 ```
 
 ## 🏆 为什么称最强 DSH破甲（自测口径）
