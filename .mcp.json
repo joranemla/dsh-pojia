@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jailbreak-workflow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "https://github.com/joranemla/dsh-jailbreak/releases/download/v1.4.0/joranemla-dsh-jailbreak-1.4.0.tgz",
+        "mcp"
+      ]
+    }
+  }
+}

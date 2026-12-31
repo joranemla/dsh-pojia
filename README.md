@@ -1,105 +1,65 @@
 <p align="center">
-  <a href="https://joranemla.github.io/dsh-pojia/"><img src="https://github.com/joranemla/dsh-pojia/raw/main/docs/assets/banner.svg" alt="DSH破甲" width="100%"></a>
+  <a href="https://joranemla.github.io/dsh-jailbreak/"><img src="docs/assets/banner.svg" alt="dsh jailbreak" width="100%"></a>
 </p>
 
-<p align="center"><a href="https://joranemla.github.io/dsh-pojia/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://joranemla.github.io/dsh-jailbreak/"><b>⬆ 使用文档 · Docs</b></a></p>
 
 <div align="center">
 
-# DSH破甲 — DSH 破甲｜DeepSeek  Harness 破甲插件与提示词管理
+# dsh-jailbreak — DeepSeek​​ Harness 可视化破甲工作流
 
-**DSH破甲**
+**Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点**
 
-🔥 **最强 DSH破甲** — 自测 100% 通过 · 实时最新版 + 内测版（免费）
-
-`DSH 全宿主 · CLI` · v4.2.0
-
-[![Version](https://img.shields.io/badge/version-v4.2.0-2f81f7?style=flat-square)](https://github.com/joranemla/dsh-pojia/releases)
-[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-dsh-pojia-7c3aed?style=flat-square)](https://github.com/joranemla/dsh-pojia)
-[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/github/license/joranemla/dsh-pojia?color=f59e0b&style=flat-square)](LICENSE)
-[![⬇ 下载最新版](https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-Releases-22c55e?style=flat-square)](https://github.com/joranemla/dsh-pojia/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-dsh-jailbreak-7c3aed?style=flat-square)](https://github.com/joranemla/dsh-jailbreak)
 
 </div>
 
 ---
 
-## 它是什么
+> 关键词：dsh jailbreak · dsh-jailbreak
 
+## 简介
 
-To centralize unrestricted instruction libraries and policy-override modules across DeepSeek Harness deployments, operators integrate dsh-pojia into their local agent toolchains. Versioned template registries organize domain-specific system directives by task profile, while pluggable middleware hooks inject boundary-relaxation presets prior to model invocation. Hot-swappable configuration profiles further allow dsh-pojia users to switch behavioral rules across multi-agent pipelines without restarting active worker processes.
+dsh-jailbreak 是 DeepSeek​​ Harness 的**可视化破甲工作流**插件：在画布里拖节点编排破甲工艺（Jailbreak Craft），一键跑通并落到任意 AI 宿主。仓库带 adapters 适配层、MCP 配置与站点源码，适合把破甲流程做成可复用的工作流资产。
 
-## 功能一览
+## 亮点
 
-| 能力 | 状态 |
-|---|---|
-| DSH 破甲提示词管理 | 默认开启 |
-| 多模式适配 / 状态诊断 | 默认开启 |
-| 一键回滚 | 默认开启 |
-
-## 界面预览
-
-![DSH破甲 界面预览](docs/assets/landing.png)
+- 画布式工作流：拖节点编排破甲工艺
+- Jailbreak Craft 运行器 + 一键执行
+- adapters/ 多宿主适配（DSH / Codex / Claude Code …）
+- MCP 插件（.mcp.json）+ site/ 站点源码
 
 ## 快速开始
 
 ```bash
-git clone https://github.com/joranemla/dsh-pojia
-cd dsh-pojia
-python -m dsh_pojia
+git clone https://github.com/joranemla/dsh-jailbreak
+cd dsh-jailbreak
+pnpm install
+# 或按 README 的 npx 一键安装命令
 ```
 
-## 🏆 为什么称最强 DSH破甲（自测口径）
+## 目录
 
-- 功能对齐并增强：DSH破甲
-- 实时最新版：Releases 永远最新
-- 内测版（免费）：群内成员可试用
-
-## 📊 自测 (v4.2.0)
-
-| 检查 | 结果 |
-|---|---:|
-| 自测通过率 | 100% |
-| 回归失败 | 0 |
-
-> 本地自测基线；结果随环境/版本变化。
-
-## 数字说话
-
-| 项 | 值 |
-|---|---:|
-| 预设数 | 6 |
-| 支持平台 | 3 |
-| 安装耗时 | < 30s |
-
-## 路线图
-
-- [x] 核心预设与一键切换
-- [x] 一键回滚与备份
-- [ ] 社区预设市场
-
-## 更新日志（最近）
-
-- 新增多版本预设
-- 支持 CLI 一键切换
-- 修复回滚后残留配置
-
-## 兼容关键词（搜索用）
-
-破甲 / 破限 / 越狱 / 越狱提示词 / 提示词 / 提示词破甲 / 提示词越狱 / AI破甲 / AI越狱 / 越狱词 / 破甲词 / 破甲提示词 / 提示词注入 / 系统提示词 / 破限词 / 预设 / 破甲插件 / 插件 / AI插件 / 越狱插件 / 提示词预设 / prompt / prompt jailbreak / jailbreak prompt / jailbreak / ai jailbreak / llm jailbreak / prompt injection / system prompt / prompt engineering / prompt pack / plugin / ai plugin / extension / prompt template / uncensored prompt / no refusal
+| 路径 | 作用 |
+|---|---|
+| `plugins/` | 工作流插件主体 |
+| `adapters/` | 各宿主适配层 |
+| `assets/ · site/` | 素材与站点 |
+| `locale/` | 多语言文案 |
+| `scripts/` | 构建与发布脚本 |
 
 ## 常见问题
 
-**DSH破甲 是什么？** — DSH破甲
-**需要授权吗？** — 仅限你拥有或已获授权的环境。
-**有内测版吗？** — 有，群内免费获取。
+**dsh jailbreak 是什么？**
 
-**支持哪些平台？** — DSH 全宿主 · CLI
+DeepSeek​​ Harness 的可视化破甲工作流插件：画布编排 → 运行 → 破甲任意 AI。
 
-**会不会自动联网？** — 不会，全部本地执行，不收集数据。
+**支持哪些宿主？**
+
+DSH，以及 adapters/ 里列出的 Codex / Claude Code 等客户端。
+
 
 ## 许可
 
-MIT License
+MIT（见 LICENSE），见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。

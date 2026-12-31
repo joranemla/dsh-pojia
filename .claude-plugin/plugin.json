@@ -1,0 +1,16 @@
+{
+  "name": "jailbreak-workflow",
+  "description": "Visual workflows with step-specific model bindings, a local canvas and per-run progress, handoff history and usage metrics.",
+  "author": {
+    "name": "joranemla",
+    "url": "https://github.com/joranemla/dsh-jailbreak"
+  },
+  "repository": "https://github.com/joranemla/dsh-jailbreak",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "visual-workflow",
+    "mcp",
+    "deepseek-harness"
+  ]
+}
