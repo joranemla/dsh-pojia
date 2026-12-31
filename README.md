@@ -11,7 +11,7 @@
 **Canvas → Run Jailbreak Craft → Jailbreak Any AI：可视化软工作流插件，带 adapters / MCP / 站点**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-dsh-jailbreak-7c3aed?style=flat-square)](https://github.com/joranemla/dsh-jailbreak)
+[![keyword](https://img.shields.io/badge/keyword-dsh--jailbreak-7c3aed?style=flat-square)](https://github.com/joranemla/dsh-jailbreak)
 
 </div>
 
